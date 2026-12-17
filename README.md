@@ -1,1 +1,1 @@
-# git-teamwork
+Team project - version B
